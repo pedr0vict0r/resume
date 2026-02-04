@@ -3,7 +3,7 @@
 [+55 91 98035 6224](https://api.whatsapp.com/send/?phone=%2B5591980356224) | [pedrovictorcosta7@gmail.com](mailto:pedrovictorcosta7@gmail.com) | [linkedin.com/in/pedro-nascimento](https://www.linkedin.com/in/pedro-nascimento/)
 
 ## PROFESSIONAL SUMMARY
-Senior Full-Stack Developer with nearly 10 years of experience designing robust software solutions for healthcare, finance, and government sectors. Expert in modernizing legacy systems and architecting scalable applications using Java (8/11/17/21), Spring Boot, and Cloud technologies. Proven track record of delivering high-compliance projects, including SBIS-certified healthcare systems and banking interoperability solutions.
+Senior Full-Stack Developer with nearly 10 years of experience designing robust software solutions for healthcare, finance, and government sectors. Expert in modernizing legacy systems and architecting scalable applications using Java (8/11/21), Spring Boot, and Cloud technologies. Proven track record of delivering high-compliance projects, including SBIS-certified healthcare systems and banking interoperability solutions.
 
 ## TECHNICAL SKILLS
 * **Languages & Backend:** Java (8, 11, 17, 21), PHP (7, 8), Spring Boot, Hibernate, JPA, JSF, PrimeFaces, Laravel, Node.js.
@@ -36,7 +36,7 @@ Senior Full-Stack Developer with nearly 10 years of experience designing robust 
 * Collaborated on the migration of legacy interfaces to modern **Angular** and **Spring Boot** architectures.
 * Managed database interactions with **MS SQL Server** within a rigorous financial compliance environment.
 
-**SISTEMÁTICA PROCESSAMENTO DE DADOS** | Remote \
+**SISTEMÁTICA PROCESSAMENTO DE DADOS** | Ananindeua, Brazil \
 *PHP Software Developer* | Mar 2019 – Oct 2020
 * Developed the Public Accounting and Public Transparency systems utilizing **PHP 7**, **Laravel**, and **CodeIgniter**.
 * Built responsive frontend interfaces using **Vue.js** and **AngularJS**, improving public data accessibility.
@@ -55,4 +55,4 @@ Senior Full-Stack Developer with nearly 10 years of experience designing robust 
 
 **Postgraduate in Data Analysis** | Descomplica College | 2026 \
 **Postgraduate in Information Technology** | Facuminas College | 2026 \
-**Technology Degree in Systems Analysis and Development** | Senac University Center | 2023
+**Technology Degree in Systems Analysis and Development** | Senac University | 2023
